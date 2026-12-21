@@ -4,7 +4,7 @@
 
 Add a format to be serial number in the specified format as a issue custom field.
 
-> Forked from [matsukei/redmine_serial_number_field](https://github.com/matsukei/redmine_serial_number_field) and upgraded for Redmine 5.x / 6.x (Zeitwerk, Ruby 3.x).
+> Forked from [matsukei/redmine_serial_number_field](https://github.com/matsukei/redmine_serial_number_field) and upgraded for Redmine 5.x / 6.x / 7.x (Zeitwerk, Ruby 3.x).
 
 ## Features
 
@@ -50,7 +50,7 @@ Add a format to be serial number in the specified format as a issue custom field
 
 ## Supported versions
 
-* Redmine 5.x / 6.x (Ruby 3.x)
+* Redmine 5.x / 6.x / 7.x (Ruby 3.x)
 
 ## Format specifications
 

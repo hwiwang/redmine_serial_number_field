@@ -16,6 +16,10 @@ jobs:
             ruby: '3.2'
           - redmine: 6.0-stable
             ruby: '3.3'
+          - redmine: 6.1-stable
+            ruby: '3.4'
+          - redmine: 7.0-stable
+            ruby: '3.4'
 
     steps:
       - name: Clone Redmine (${{ matrix.redmine }})
@@ -23,7 +27,7 @@ jobs:
           git clone --depth 1 --branch ${{ matrix.redmine }} https://github.com/redmine/redmine.git redmine
 
       - name: Checkout plugin
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           path: redmine/plugins/redmine_serial_number_field
 

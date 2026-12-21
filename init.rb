@@ -10,11 +10,6 @@ end
 
 require_relative 'lib/serial_number_field'
 
-# Run setup immediately: plugin initializers are already executing inside a
-# to_prepare callback, so a newly registered to_prepare block would not run
-# during the initial production boot. Keep the to_prepare hook for reloads.
+# Redmine 5/6/7 PluginLoader runs init.rb via `load` inside a `to_prepare` block
+# on both initial boot and development reloads.
 SerialNumberField.setup!
-
-Rails.application.config.to_prepare do
-  SerialNumberField.setup!
-end
