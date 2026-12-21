@@ -2,13 +2,20 @@ require 'pathname'
 
 module SerialNumberField
   def self.root
-    @root ||= Pathname.new File.expand_path('..', File.dirname(__FILE__))
+    @root ||= Pathname.new(File.expand_path('..', __dir__))
+  end
+
+  def self.setup!
+    # Trigger Zeitwerk autoload & registration
+    SerialNumberField::Format
+    SerialNumberField::Hooks::IssueViewHook
+
+    unless Issue.included_modules.include?(SerialNumberField::Patches::IssuePatch)
+      Issue.include(SerialNumberField::Patches::IssuePatch)
+    end
+
+    unless IssueCustomField.ancestors.include?(SerialNumberField::Patches::IssueCustomFieldPatch)
+      IssueCustomField.prepend(SerialNumberField::Patches::IssueCustomFieldPatch)
+    end
   end
 end
-
-# Load patches for Redmine
-Rails.configuration.to_prepare do
-  Dir[SerialNumberField.root.join('app/patches/**/*_patch.rb')].each { |f| require_dependency f }
-end
-
-Dir[SerialNumberField.root.join('app/hooks/**/*_hook.rb')].each { |f| require_dependency f }

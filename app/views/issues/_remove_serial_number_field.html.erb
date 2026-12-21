@@ -1,8 +1,17 @@
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
-    const elements = document.querySelectorAll('input.serial_number_cf');
-    elements.forEach(function(element, i) {
-      element.parentElement.remove();
-    });
-  });
+  (function() {
+    function removeSerialNumberInputs() {
+      document.querySelectorAll('input.serial_number_cf').forEach(function(element) {
+        if (element.parentElement) {
+          element.parentElement.remove();
+        }
+      });
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', removeSerialNumberInputs);
+    } else {
+      removeSerialNumberInputs();
+    }
+  })();
 </script>

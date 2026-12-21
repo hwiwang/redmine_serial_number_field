@@ -30,7 +30,7 @@ class IssueTest < ActiveSupport::TestCase
     assert_added_serial_number(issue.id, 'MCC-0001', @default_custom_field)
 
     # changed regexp(forced)
-    @default_custom_field.update_attributes(regexp: 'ABC-{0001}')
+    @default_custom_field.update(regexp: 'ABC-{0001}')
 
     issue = Issue.new(:project_id => 1, :tracker_id => 3, :author_id => 3, :subject => 'test_create_2')
     assert issue.save
