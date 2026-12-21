@@ -1,8 +1,12 @@
 # Redmine Serial Number Field
 
-[English »](https://github.com/hwiwang/redmine_serial_number_field/blob/main/README.en.md)
+[![Test](https://github.com/hwiwang/redmine_serial_number_field/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/hwiwang/redmine_serial_number_field/actions/workflows/test.yml)
+
+[日本語](README.md) | [English](README.en.md) | [简体中文](README.zh.md)
 
 Redmine に自動で連番を付加するカスタムフィールドを提供するプラグインです。
+
+> 本リポジトリは [matsukei/redmine_serial_number_field](https://github.com/matsukei/redmine_serial_number_field) をフォークし、Redmine 5.x / 6.x / 7.x（Zeitwerk・Ruby 3.x）対応としてメンテナンスしています。
 
 > 本リポジトリは [matsukei/redmine_serial_number_field](https://github.com/matsukei/redmine_serial_number_field) をフォークし、Redmine 5.x / 6.x / 7.x（Zeitwerk・Ruby 3.x）対応にアップグレードしたものです。
 
@@ -42,11 +46,11 @@ Redmine に自動で連番を付加するカスタムフィールドを提供す
 
 *Administration > Custom fields > Issues > 自動採番*
 
-![usage.png](https://github.com/hwiwang/redmine_serial_number_field/blob/main/doc/images/usage.png)
+![usage.png](doc/images/usage.png)
 
 *Issues*
 
-![issues.png](https://github.com/hwiwang/redmine_serial_number_field/blob/main/doc/images/issues.png)
+![issues.png](doc/images/issues.png)
 
 ## Supported versions
 
@@ -77,6 +81,11 @@ Redmine に自動で連番を付加するカスタムフィールドを提供す
 2. `$ cd your_redmine_path/`
 3. `$ bundle install`
 4. Redmineを再起動してください
+
+## Credits & Maintenance
+
+* Original author: [Matsukei Co.,Ltd](http://www.matsukei.co.jp/) ([upstream repository](https://github.com/matsukei/redmine_serial_number_field))
+* Fork maintainer (Redmine 5.x / 6.x / 7.x support): [@hwiwang](https://github.com/hwiwang)
 
 ## License
 

@@ -1,8 +1,12 @@
 # Redmine Serial Number Field
 
-[日本語 »](https://github.com/hwiwang/redmine_serial_number_field/blob/main/README.md)
+[![Test](https://github.com/hwiwang/redmine_serial_number_field/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/hwiwang/redmine_serial_number_field/actions/workflows/test.yml)
+
+[日本語](README.md) | [English](README.en.md) | [简体中文](README.zh.md)
 
 Add a format to be serial number in the specified format as a issue custom field.
+
+> Forked from [matsukei/redmine_serial_number_field](https://github.com/matsukei/redmine_serial_number_field) and maintained for Redmine 5.x / 6.x / 7.x (Zeitwerk, Ruby 3.x).
 
 > Forked from [matsukei/redmine_serial_number_field](https://github.com/matsukei/redmine_serial_number_field) and upgraded for Redmine 5.x / 6.x / 7.x (Zeitwerk, Ruby 3.x).
 
@@ -42,11 +46,11 @@ Add a format to be serial number in the specified format as a issue custom field
 
 *Administration > Custom fields > Issues > Automatic serial number*
 
-![usage.png](https://github.com/hwiwang/redmine_serial_number_field/blob/main/doc/images/usage.en.png)
+![usage.png](doc/images/usage.en.png)
 
 *Issues*
 
-![issues.png](https://github.com/hwiwang/redmine_serial_number_field/blob/main/doc/images/issues.png)
+![issues.png](doc/images/issues.png)
 
 ## Supported versions
 
@@ -77,6 +81,11 @@ Add a format to be serial number in the specified format as a issue custom field
 2. `$ cd your_redmine_path/`
 3. `$ bundle install`
 4. Please restart Redmine
+
+## Credits & Maintenance
+
+* Original author: [Matsukei Co.,Ltd](http://www.matsukei.co.jp/) ([upstream repository](https://github.com/matsukei/redmine_serial_number_field))
+* Fork maintainer (Redmine 5.x / 6.x / 7.x support): [@hwiwang](https://github.com/hwiwang)
 
 ## License
 

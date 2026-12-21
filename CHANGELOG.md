@@ -1,12 +1,12 @@
 ## 4.0.0
 
-- Support Redmine 5.x / 6.x / 7.x (Ruby 3.x) and drop Redmine 4.x support
-- Refactor plugin structure for Zeitwerk autoloading and remove deprecated `require_dependency`
-- Remove `fiscali` gem dependency (pure Ruby Japanese fiscal year calculation)
-- Optimize max serial number lookup with SQL `LIKE` filtering and escaped regex matching
-- Replace jQuery usage in views with vanilla JavaScript
-- Replace deprecated `update_attributes(!)` calls with `update(!)`
-- Add Simplified Chinese (`zh`) locale
+- Support Redmine 5.x / 6.x / 7.x (Ruby 3.x) and drop Redmine 4.x support (@hwiwang)
+- Refactor plugin structure for Zeitwerk autoloading and remove deprecated `require_dependency` (@hwiwang)
+- Remove `fiscali` gem dependency (pure Ruby Japanese fiscal year calculation) (@hwiwang)
+- Optimize max serial number lookup with SQL `LIKE` filtering and escaped regex matching (@hwiwang)
+- Replace jQuery usage in views with vanilla JavaScript (@hwiwang)
+- Replace deprecated `update_attributes(!)` calls with `update(!)` (@hwiwang)
+- Add Simplified Chinese (`zh`) locale (@hwiwang)
 
 ## 3.0.0
 
