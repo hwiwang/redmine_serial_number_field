@@ -1,6 +1,6 @@
 # Redmine Serial Number Field
 
-[日本語 »](https://github.com/matsukei/redmine_serial_number_field/blob/master/README.md)
+[日本語](README.md) | [English](README.en.md) | [简体中文](README.zh.md)
 
 Add a format to be serial number in the specified format as a issue custom field.
 
@@ -40,15 +40,15 @@ Add a format to be serial number in the specified format as a issue custom field
 
 *Administration > Custom fields > Issues > Automatic serial number*
 
-![usage.png](https://github.com/matsukei/redmine_serial_number_field/blob/master/doc/images/usage.en.png)
+![usage.png](doc/images/usage.en.png)
 
 *Issues*
 
-![issues.png](https://github.com/matsukei/redmine_serial_number_field/blob/master/doc/images/issues.png)
+![issues.png](doc/images/issues.png)
 
 ## Supported versions
 
-* Redmine 4.1 (Ruby 2.6)
+* Redmine 5.x / 6.x / 7.x (Ruby 3.x)
 
 ## Format specifications
 

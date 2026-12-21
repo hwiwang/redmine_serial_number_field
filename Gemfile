@@ -1,6 +1,1 @@
-gem 'fiscali'
-
-group :test do
-  gem 'rails-controller-testing'
-  gem 'byebug'
-end
+# Zero external gem dependencies (fiscal year calculation is implemented in pure Ruby).

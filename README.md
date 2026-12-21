@@ -1,6 +1,6 @@
 # Redmine Serial Number Field
 
-[English »](https://github.com/matsukei/redmine_serial_number_field/blob/master/README.en.md)
+[日本語](README.md) | [English](README.en.md) | [简体中文](README.zh.md)
 
 Redmine に自動で連番を付加するカスタムフィールドを提供するプラグインです。
 
@@ -40,15 +40,15 @@ Redmine に自動で連番を付加するカスタムフィールドを提供す
 
 *Administration > Custom fields > Issues > 自動採番*
 
-![usage.png](https://github.com/matsukei/redmine_serial_number_field/blob/master/doc/images/usage.png)
+![usage.png](doc/images/usage.png)
 
 *Issues*
 
-![issues.png](https://github.com/matsukei/redmine_serial_number_field/blob/master/doc/images/issues.png)
+![issues.png](doc/images/issues.png)
 
 ## Supported versions
 
-* Redmine 4.1 (Ruby 2.6)
+* Redmine 5.x / 6.x / 7.x (Ruby 3.x)
 
 ## Format specifications
 

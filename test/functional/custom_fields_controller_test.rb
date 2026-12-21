@@ -1,20 +1,7 @@
 require File.expand_path('../../test_helper', __FILE__)
 
-class SerialNumberField::CustomFieldsControllerTest < ActionController::TestCase
+class SerialNumberField::CustomFieldsControllerTest < Redmine::ControllerTest
   tests CustomFieldsController
-
-  fixtures :custom_fields, :custom_values,
-           :custom_fields_projects, :custom_fields_trackers,
-           :roles, :users,
-           :members, :member_roles,
-           :groups_users,
-           :trackers, :projects_trackers,
-           :enabled_modules,
-           :projects, :issues,
-           :issue_statuses,
-           :issue_categories,
-           :enumerations,
-           :workflows
 
   def setup
     @request.session[:user_id] = 1
@@ -89,7 +76,7 @@ class SerialNumberField::CustomFieldsControllerTest < ActionController::TestCase
             }
           }
       end
-      assert_redirected_to "/custom_fields/#{field.id}/edit"
+      assert_redirected_to '/custom_fields?tab=IssueCustomField'
 
       assert_equal field_name, field.name
       assert_equal valid_regexp, field.regexp
