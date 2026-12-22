@@ -50,7 +50,9 @@ def valid_regexp_values
     '{ISO}-{000}',
     '{0000}', '#{yyyy}-{00000}',
     'OCG-{yy}-{00000}', '日本語{YYYY}-{00000}',
-    ' {YY}-{00000}', '!{00000}'
+    ' {YY}-{00000}', '!{00000}',
+    '{project_name}-{tracker_name}-{0000}',
+    '{project_id}-{tracker_id}-{yyyy}-{0000}'
   ]
 end
 

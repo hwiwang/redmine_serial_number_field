@@ -2,7 +2,7 @@ Redmine::Plugin.register :redmine_serial_number_field do
   name 'Redmine Serial Number Field'
   author 'Matsukei Co.,Ltd (maintained by hwiwang)'
   description 'Add a format to be serial number in the specified format as a issue custom field.'
-  version '4.0.0'
+  version '4.1.0'
   requires_redmine version_or_higher: '5.0'
   url 'https://github.com/hwiwang/redmine_serial_number_field'
   author_url 'http://www.matsukei.co.jp/'

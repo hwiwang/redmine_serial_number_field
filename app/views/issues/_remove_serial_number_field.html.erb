@@ -1,4 +1,4 @@
-<script>
+<%= javascript_tag do %>
   (function() {
     function removeSerialNumberInputs() {
       document.querySelectorAll('input.serial_number_cf').forEach(function(element) {
@@ -14,4 +14,4 @@
       removeSerialNumberInputs();
     }
   })();
-</script>
+<% end %>

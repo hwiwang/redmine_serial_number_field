@@ -17,5 +17,13 @@ module SerialNumberField
     unless IssueCustomField.ancestors.include?(SerialNumberField::Patches::IssueCustomFieldPatch)
       IssueCustomField.prepend(SerialNumberField::Patches::IssueCustomFieldPatch)
     end
+
+    unless Project.included_modules.include?(SerialNumberField::Patches::ProjectPatch)
+      Project.include(SerialNumberField::Patches::ProjectPatch)
+    end
+
+    unless Tracker.included_modules.include?(SerialNumberField::Patches::TrackerPatch)
+      Tracker.include(SerialNumberField::Patches::TrackerPatch)
+    end
   end
 end
